@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
-  "apk": "ALSProductionLogs-3.0.apk",
-  "notes": "The app now checks for updates every time it opens and when you come back to it."
+  "version": "3.1",
+  "apk": "ALSProductionLogs-3.1.apk",
+  "notes": "Choosing a client is easier: tap the client field to open a searchable list."
 }
