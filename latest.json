@@ -1,5 +1,5 @@
 {
-  "version": "2.9",
-  "apk": "ALSProductionLogs-2.9.apk",
-  "notes": "Every phone now shares the same technicians, settings and production data automatically."
+  "version": "3.0",
+  "apk": "ALSProductionLogs-3.0.apk",
+  "notes": "The app now checks for updates every time it opens and when you come back to it."
 }
