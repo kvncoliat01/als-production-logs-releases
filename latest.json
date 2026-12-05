@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
-  "apk": "ALSProductionLogs-2.3.apk",
-  "notes": "Updates now come from the als-production-logs-releases repository. Layout is left out of the technician stats."
+  "version": "2.4",
+  "apk": "ALSProductionLogs-2.4.apk",
+  "notes": "Fixed: after resetting production data, today's fields now clear too."
 }
