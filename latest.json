@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
-  "apk": "ALSProductionLogs-3.1.apk",
-  "notes": "Choosing a client is easier: tap the client field to open a searchable list."
+  "version": "3.2",
+  "apk": "ALSProductionLogs-3.2.apk",
+  "notes": "Cleaner station cards: matching boxed fields, even spacing, and station buttons that stay in view."
 }
