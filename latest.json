@@ -1,5 +1,5 @@
 {
-  "version": "2.7",
-  "apk": "ALSProductionLogs-2.7.apk",
-  "notes": "Check for updates sees a new version immediately after it is published."
+  "version": "2.8",
+  "apk": "ALSProductionLogs-2.8.apk",
+  "notes": "Shared data: connect phones to one team in Settings \u2192 Shared data so everyone sees the same technicians, settings and production."
 }
