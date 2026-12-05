@@ -1,0 +1,5 @@
+{
+  "version": "2.3",
+  "apk": "ALSProductionLogs-2.3.apk",
+  "notes": "Updates now come from the als-production-logs-releases repository. Layout is left out of the technician stats."
+}
