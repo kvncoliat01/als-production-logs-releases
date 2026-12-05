@@ -1,5 +1,5 @@
 {
-  "version": "2.5",
-  "apk": "ALSProductionLogs-2.5.apk",
-  "notes": "Check for updates now shows the installed and latest versions, and fixes an old saved update source."
+  "version": "2.6",
+  "apk": "ALSProductionLogs-2.6.apk",
+  "notes": "Crusher stations are now one machine each; no machine settings for crushers."
 }
