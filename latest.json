@@ -1,5 +1,5 @@
 {
-  "version": "2.4",
-  "apk": "ALSProductionLogs-2.4.apk",
-  "notes": "Fixed: after resetting production data, today's fields now clear too."
+  "version": "2.5",
+  "apk": "ALSProductionLogs-2.5.apk",
+  "notes": "Check for updates now shows the installed and latest versions, and fixes an old saved update source."
 }
