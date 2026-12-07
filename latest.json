@@ -1,5 +1,5 @@
 {
-  "version": "3.2",
-  "apk": "ALSProductionLogs-3.2.apk",
-  "notes": "Cleaner station cards: matching boxed fields, even spacing, and station buttons that stay in view."
+  "version": "3.3",
+  "apk": "ALSProductionLogs-3.3.apk",
+  "notes": "Sample number fields open a number keyboard. Pulverizers now take one client at a time: finish it, then start the next."
 }
