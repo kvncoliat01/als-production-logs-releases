@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
-  "apk": "ALSProductionLogs-3.3.apk",
-  "notes": "Sample number fields open a number keyboard. Pulverizers now take one client at a time: finish it, then start the next."
+  "version": "3.4",
+  "apk": "ALSProductionLogs-3.4.apk",
+  "notes": "Pulverizing stations have one client list for all their machines."
 }
