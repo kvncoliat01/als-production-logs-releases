@@ -1,5 +1,5 @@
 {
-  "version": "3.6",
-  "apk": "ALSProductionLogs-3.6.apk",
-  "notes": "Sign in with Microsoft; Export saves to your OneDrive Documents folder; admins can view accounts and assign roles in Settings."
+  "version": "3.7",
+  "apk": "ALSProductionLogs-3.7.apk",
+  "notes": "Export asks for confirmation first and shows the file name."
 }
