@@ -1,5 +1,5 @@
 {
-  "version": "3.5",
-  "apk": "ALSProductionLogs-3.5.apk",
-  "notes": "Export button: fills the Daily Crew Production spreadsheet for the shift on screen and saves it as Daily Crew Production mmddyyyy.xlsx."
+  "version": "3.6",
+  "apk": "ALSProductionLogs-3.6.apk",
+  "notes": "Sign in with Microsoft; Export saves to your OneDrive Documents folder; admins can view accounts and assign roles in Settings."
 }
