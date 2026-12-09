@@ -1,5 +1,5 @@
 {
-  "version": "3.4",
-  "apk": "ALSProductionLogs-3.4.apk",
-  "notes": "Pulverizing stations have one client list for all their machines."
+  "version": "3.5",
+  "apk": "ALSProductionLogs-3.5.apk",
+  "notes": "Export button: fills the Daily Crew Production spreadsheet for the shift on screen and saves it as Daily Crew Production mmddyyyy.xlsx."
 }
