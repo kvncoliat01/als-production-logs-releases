@@ -1,5 +1,5 @@
 {
-  "version": "3.7",
-  "apk": "ALSProductionLogs-3.7.apk",
-  "notes": "Export asks for confirmation first and shows the file name."
+  "version": "3.8",
+  "apk": "ALSProductionLogs-3.8.apk",
+  "notes": "Export now hands the spreadsheet to the OneDrive app (works with company app protection). Sign-in is only for roles."
 }
