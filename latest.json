@@ -1,5 +1,5 @@
 {
-  "version": "3.23",
-  "apk": "ALSProductionLogs-3.23.apk",
-  "notes": "Export file name is just the date and the shift (AM, PM, Graveyard)."
+  "version": "3.24",
+  "apk": "ALSProductionLogs-3.24.apk",
+  "notes": "Export file name uses a two-digit year, e.g. Daily Crew Production 122126 AM."
 }
