@@ -1,5 +1,5 @@
 {
-  "version": "3.16",
-  "apk": "ALSProductionLogs-3.16.apk",
-  "notes": "Supervisor and lead hand for each shift (Settings \u203a Shifts), filled in on the export."
+  "version": "3.17",
+  "apk": "ALSProductionLogs-3.17.apk",
+  "notes": "Supervisor and lead hand are now entered on the main screen for each shift and filled in on the export."
 }
