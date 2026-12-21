@@ -1,5 +1,5 @@
 {
-  "version": "3.22",
-  "apk": "ALSProductionLogs-3.22.apk",
-  "notes": "Export file name now includes the shift (e.g. AM, PM, Graveyard) and Weekend for weekend shifts."
+  "version": "3.23",
+  "apk": "ALSProductionLogs-3.23.apk",
+  "notes": "Export file name is just the date and the shift (AM, PM, Graveyard)."
 }
