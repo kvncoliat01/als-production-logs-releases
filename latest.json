@@ -1,5 +1,5 @@
 {
-  "version": "3.18",
-  "apk": "ALSProductionLogs-3.18.apk",
-  "notes": "Supervisors and lead hands lists in Settings; pick them for each shift from dropdowns on the main screen."
+  "version": "3.19",
+  "apk": "ALSProductionLogs-3.19.apk",
+  "notes": "Export leaves Supervisor and Lead Hand blank when nobody is picked."
 }
