@@ -1,5 +1,5 @@
 {
-  "version": "3.13",
-  "apk": "ALSProductionLogs-3.13.apk",
-  "notes": "Shared database can now require a login: the app signs in to it with your Microsoft account (set up in Settings \u203a Shared data)."
+  "version": "3.14",
+  "apk": "ALSProductionLogs-3.14.apk",
+  "notes": "Microsoft sign-in removed. The app opens straight away again and Settings is open to everyone."
 }
