@@ -1,5 +1,5 @@
 {
-  "version": "3.21",
-  "apk": "ALSProductionLogs-3.21.apk",
-  "notes": "Supervisor and lead hand now show once, at the top under the shift."
+  "version": "3.22",
+  "apk": "ALSProductionLogs-3.22.apk",
+  "notes": "Export file name now includes the shift (e.g. AM, PM, Graveyard) and Weekend for weekend shifts."
 }
