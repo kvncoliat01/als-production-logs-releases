@@ -1,5 +1,5 @@
 {
-  "version": "3.8",
-  "apk": "ALSProductionLogs-3.8.apk",
-  "notes": "Export now hands the spreadsheet to the OneDrive app (works with company app protection). Sign-in is only for roles."
+  "version": "3.9",
+  "apk": "ALSProductionLogs-3.9.apk",
+  "notes": "Microsoft sign-in hidden: Export uses the account already signed in to the OneDrive app."
 }
