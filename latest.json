@@ -1,5 +1,5 @@
 {
-  "version": "3.9",
-  "apk": "ALSProductionLogs-3.9.apk",
-  "notes": "Microsoft sign-in hidden: Export uses the account already signed in to the OneDrive app."
+  "version": "3.10",
+  "apk": "ALSProductionLogs-3.10.apk",
+  "notes": "Fixes: picks no longer lost when another phone syncs; sync can't get stuck; no crash when rotating during an update; Pulv total in exports counts extra pulverizers."
 }
