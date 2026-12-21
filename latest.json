@@ -1,5 +1,5 @@
 {
-  "version": "3.15",
-  "apk": "ALSProductionLogs-3.15.apk",
-  "notes": "Renamed stations keep their recorded counts; fixed a crash with stations synced without machines."
+  "version": "3.16",
+  "apk": "ALSProductionLogs-3.16.apk",
+  "notes": "Supervisor and lead hand for each shift (Settings \u203a Shifts), filled in on the export."
 }
