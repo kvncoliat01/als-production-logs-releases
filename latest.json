@@ -1,5 +1,5 @@
 {
-  "version": "3.11",
-  "apk": "ALSProductionLogs-3.11.apk",
-  "notes": "Microsoft sign-in is required to open the app. Fixes: new phones can't take over Admin, removed accounts are signed out, a wrong sign-in setup can be fixed from the sign-in screen."
+  "version": "3.12",
+  "apk": "ALSProductionLogs-3.12.apk",
+  "notes": "Backup: Export all saves everything to one file; Import all restores it for the whole team (Settings \u203a Backup)."
 }
