@@ -1,5 +1,5 @@
 {
-  "version": "3.14",
-  "apk": "ALSProductionLogs-3.14.apk",
-  "notes": "Microsoft sign-in removed. The app opens straight away again and Settings is open to everyone."
+  "version": "3.15",
+  "apk": "ALSProductionLogs-3.15.apk",
+  "notes": "Renamed stations keep their recorded counts; fixed a crash with stations synced without machines."
 }
