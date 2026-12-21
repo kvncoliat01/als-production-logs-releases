@@ -1,5 +1,5 @@
 {
-  "version": "3.25",
-  "apk": "ALSProductionLogs-3.25.apk",
-  "notes": "Export file name uses underscores, e.g. Daily_Crew_Production_122126_AM.xlsx."
+  "version": "3.26",
+  "apk": "ALSProductionLogs-3.26.apk",
+  "notes": "Export file name shows only AM, PM or Graveyard; Weekend is left out."
 }
