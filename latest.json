@@ -1,5 +1,5 @@
 {
-  "version": "3.10",
-  "apk": "ALSProductionLogs-3.10.apk",
-  "notes": "Fixes: picks no longer lost when another phone syncs; sync can't get stuck; no crash when rotating during an update; Pulv total in exports counts extra pulverizers."
+  "version": "3.11",
+  "apk": "ALSProductionLogs-3.11.apk",
+  "notes": "Microsoft sign-in is required to open the app. Fixes: new phones can't take over Admin, removed accounts are signed out, a wrong sign-in setup can be fixed from the sign-in screen."
 }
