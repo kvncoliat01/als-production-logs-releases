@@ -1,5 +1,5 @@
 {
-  "version": "3.19",
-  "apk": "ALSProductionLogs-3.19.apk",
-  "notes": "Export leaves Supervisor and Lead Hand blank when nobody is picked."
+  "version": "3.20",
+  "apk": "ALSProductionLogs-3.20.apk",
+  "notes": "Supervisors and lead hands are set up per shift and fill in automatically; Settings is now a menu of sections."
 }
