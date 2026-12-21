@@ -1,5 +1,5 @@
 {
-  "version": "3.12",
-  "apk": "ALSProductionLogs-3.12.apk",
-  "notes": "Backup: Export all saves everything to one file; Import all restores it for the whole team (Settings \u203a Backup)."
+  "version": "3.13",
+  "apk": "ALSProductionLogs-3.13.apk",
+  "notes": "Shared database can now require a login: the app signs in to it with your Microsoft account (set up in Settings \u203a Shared data)."
 }
