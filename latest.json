@@ -1,5 +1,5 @@
 {
-  "version": "3.28",
-  "apk": "ALSProductionLogs-3.28.apk",
-  "notes": "Export file name ends with the shift's own name (Weekend left out)."
+  "version": "3.29",
+  "apk": "ALSProductionLogs-3.29.apk",
+  "notes": "Settings \u203a Export: choose the file name, date format, and Excel or PDF. Shift name copied as is."
 }
