@@ -1,5 +1,5 @@
 {
-  "version": "3.27",
-  "apk": "ALSProductionLogs-3.27.apk",
-  "notes": "Export file name writes Graveyard as GY."
+  "version": "3.28",
+  "apk": "ALSProductionLogs-3.28.apk",
+  "notes": "Export file name ends with the shift's own name (Weekend left out)."
 }
