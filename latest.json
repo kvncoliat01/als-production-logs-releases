@@ -1,5 +1,5 @@
 {
-  "version": "3.26",
-  "apk": "ALSProductionLogs-3.26.apk",
-  "notes": "Export file name shows only AM, PM or Graveyard; Weekend is left out."
+  "version": "3.27",
+  "apk": "ALSProductionLogs-3.27.apk",
+  "notes": "Export file name writes Graveyard as GY."
 }
